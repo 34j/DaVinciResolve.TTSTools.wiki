@@ -1,0 +1,22 @@
+## Lua
+
+### luarocks
+luarocks can be installed comparably easily by using
+- luarocks-*.*.*-win32.zip from [here](http://luarocks.github.io/luarocks/releases/)
+To install packages which requires `c` compilation, below are also required
+- installing MinGW
+- installing OpenSSL  
+However, such packages (Lua File System, etc...) which requires compilation via `luarocks` do not work, probably because DaVinci Resolve does not use vanilla interpreter.
+
+### Encoding problems
+use `mediaStorage:GetFileList(folderPath)` instead of `io.popen("dir " .. folderPath .. "/b"):lines()` to avoid encoding problems.
+
+## Software that unifies various TTS software products
+
+- [ruche7/VoiceroidUtil: The utility tool for VOICEROID\.](https://github.com/ruche7/VoiceroidUtil)
+- [AssistantSeika の説明 \[努力したWiki\]](https://hgotoh.jp/wiki/doku.php/documents/voiceroid/assistantseika/assistantseika-000) Unfortunately, not open source.
+
+## Api references of TTS software products
+
+- [AI\.Talk\.Editor\.Api 名前空間](https://aivoice.jp/manual/editor/API/html/d7d48194-41c9-aeda-7971-a604090d36c9.htm)
+- [voicevox\_engine API Document](https://voicevox.github.io/voicevox_engine/api/)
