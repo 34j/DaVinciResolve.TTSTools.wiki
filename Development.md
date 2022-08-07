@@ -15,7 +15,7 @@ use `mediaStorage:GetFileList(folderPath)` instead of `io.popen("dir " .. folder
 ## Software that unifies various TTS software products
 
 - [ruche7/VoiceroidUtil: The utility tool for VOICEROID\.](https://github.com/ruche7/VoiceroidUtil)
-- [AssistantSeika の説明 \[努力したWiki\]](https://hgotoh.jp/wiki/doku.php/documents/voiceroid/assistantseika/assistantseika-000) Unfortunately, not open source.
+- [AssistantSeika の説明 \[努力したWiki\]](https://hgotoh.jp/wiki/doku.php/documents/voiceroid/assistantseika/assistantseika-000) Unfortunately, this is not open source.
 
 ## Api references of TTS software products
 
