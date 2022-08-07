@@ -3,16 +3,17 @@
 ### luarocks
 [luarocks](https://github.com/luarocks/luarocks) can be installed comparably easily by using
 
-- luarocks-*.*.*-win32.zip from [here](http://luarocks.github.io/luarocks/releases/)
+- `luarocks-*.*.*-win32.zip` from [here](http://luarocks.github.io/luarocks/releases/)
 
 To install packages which requires `c` compilation, below are also required
 
 - installing [MinGW](https://sourceforge.net/projects/mingw/)
 - installing [OpenSSL](https://wiki.openssl.org/index.php/Binaries)
 
-However, such packages (e.g. [Lua File System](https://github.com/lunarmodules/luafilesystem), etc...) which requires compilation via `luarocks` do not work, probably because DaVinci Resolve does not use vanilla interpreter.
+However, such packages (e.g. [Lua File System](https://github.com/lunarmodules/luafilesystem), etc...) which requires compilation via `luarocks` do not work, probably because `DaVinci Resolve` does not use vanilla interpreter.
 
 ### Encoding problems
+
 use `mediaStorage:GetFileList(folderPath)` instead of `io.popen("dir " .. folderPath .. "/b"):lines()` to avoid encoding problems.
 
 ## Software that unifies various TTS software products
