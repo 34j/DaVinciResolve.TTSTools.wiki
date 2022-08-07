@@ -1,3 +1,7 @@
+## Code Style
+- language server -> [sumneko/lua-language-server](https://github.com/sumneko/lua-language-server/wiki/Annotations)
+    Use in default state.
+
 ## Lua
 
 ### luarocks
