@@ -2,6 +2,19 @@
 - language server -> [sumneko/lua-language-server](https://github.com/sumneko/lua-language-server/wiki/Annotations)
     Use in default state.
 
+## Psd
+
+### ImageMagick
+
+```shell
+> convert test.psd -set filename:layers %l out-%[filename:layers].png`
+```
+
+#### Problems (Critical)
+
+- Layer hierarchy is unknown
+- Encoding Problems
+
 ## Lua
 
 ### luarocks
