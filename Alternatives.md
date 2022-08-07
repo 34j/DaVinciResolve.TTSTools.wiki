@@ -1,0 +1,2 @@
+- [NUROKU/DavinciResolve\_VoiceAutoTool](https://github.com/NUROKU/DavinciResolve_VoiceAutoTool)
+- [nakano000/Resolve\_Script](https://github.com/nakano000/Resolve_Script)
