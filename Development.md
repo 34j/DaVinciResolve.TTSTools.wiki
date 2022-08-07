@@ -2,8 +2,11 @@
 
 ### luarocks
 [luarocks](https://github.com/luarocks/luarocks) can be installed comparably easily by using
+
 - luarocks-*.*.*-win32.zip from [here](http://luarocks.github.io/luarocks/releases/)
+
 To install packages which requires `c` compilation, below are also required
+
 - installing [MinGW](https://sourceforge.net/projects/mingw/)
 - installing [OpenSSL](https://wiki.openssl.org/index.php/Binaries)
 
