@@ -4,8 +4,9 @@
 luarocks can be installed comparably easily by using
 - luarocks-*.*.*-win32.zip from [here](http://luarocks.github.io/luarocks/releases/)
 To install packages which requires `c` compilation, below are also required
-- installing MinGW
-- installing OpenSSL  
+- installing [MinGW](https://sourceforge.net/projects/mingw/)
+- installing [OpenSSL](https://wiki.openssl.org/index.php/Binaries)
+
 However, such packages (Lua File System, etc...) which requires compilation via `luarocks` do not work, probably because DaVinci Resolve does not use vanilla interpreter.
 
 ### Encoding problems
