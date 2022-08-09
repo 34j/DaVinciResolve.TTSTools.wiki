@@ -18,6 +18,7 @@
 
 - Layer hierarchy is unknown
 - Encoding Problems
+- Cannot save a layer with a name that contains characters that cannot be used as a file name.
 
 ## Lua
 
