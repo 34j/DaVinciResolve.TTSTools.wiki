@@ -5,7 +5,7 @@
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
 
 ```shell
-> psd2pngs.py from.psd
+> psd2pngs from.psd
 ```
 
 ### ImageMagick
