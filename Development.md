@@ -4,10 +4,14 @@
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
 
+```shell
+> psd2pngs.py from.psd
+```
+
 ### ImageMagick
 
 ```shell
-> convert test.psd -set filename:layers %l out-%[filename:layers].png
+> convert from.psd -set filename:layers %l out-%[filename:layers].png
 ```
 
 #### Problems (Critical)
