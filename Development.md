@@ -1,8 +1,8 @@
-## Code Style
-- language server -> [sumneko/lua-language-server](https://github.com/sumneko/lua-language-server/wiki/Annotations)
-    Use in default state.
+
 
 ## Psd
+
+### [psd2img](https://github.com/34j/psd2pngs) (手前味噌)
 
 ### ImageMagick
 
@@ -16,6 +16,10 @@
 - Encoding Problems
 
 ## Lua
+
+### Code Style
+- language server -> [sumneko/lua-language-server](https://github.com/sumneko/lua-language-server/wiki/Annotations)
+    Use in default state.
 
 ### luarocks
 [luarocks](https://github.com/luarocks/luarocks) can be installed comparably easily by using
