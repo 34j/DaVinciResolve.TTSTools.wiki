@@ -7,7 +7,7 @@
 ### ImageMagick
 
 ```shell
-> convert test.psd -set filename:layers %l out-%[filename:layers].png`
+> convert test.psd -set filename:layers %l out-%[filename:layers].png
 ```
 
 #### Problems (Critical)
