@@ -2,7 +2,7 @@
 
 ## Psd
 
-### [psd2img](https://github.com/34j/psd2pngs) (手前味噌)
+### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
 
 ### ImageMagick
 
