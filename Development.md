@@ -13,6 +13,133 @@ DaVinci Resolve Fusion offers two ways to import/export node data. Both file for
 Thus, the `.settings` file is more consistent with our purpose.
 A `.settings` file is usually written in the following format:
 
+```lua
+{
+	Tools = ordered() {
+		Group1 = GroupOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "Input",
+				}
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Dissolve1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo {
+				Pos = { 897.666, 153.286 },
+				Flags = {
+					Expanded = true,
+					AllowPan = false,
+					AutoSnap = true,
+					RemoveRouters = true
+				},
+				Size = { 298, 106.637, 149, 24.2424 },
+				Direction = "Horizontal",
+				PipeStyle = "Direct",
+				Scale = 1,
+				Offset = { -897.666, -153.286 }
+			},
+			Tools = ordered() {
+				Dissolve1 = Dissolve {
+					Transitions = {
+						[0] = "DFTDissolve"
+					},
+					Inputs = {
+						Mix = Input { Value = 0.9, },
+						Background = Input {
+							SourceOp = "Plasma1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BrightnessContrast1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 983.666, 167.983 } },
+				},
+				BrightnessContrast1 = BrightnessContrast {
+					Inputs = {
+						Input = Input {
+							SourceOp = "MediaIn1",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 811.666, 202.195 } },
+				},
+				Plasma1 = Plasma {
+					Inputs = {
+						GlobalOut = Input { Value = 278, },
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						UseFrameFormatSettings = Input { Value = 1, },
+						["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+					},
+					ViewInfo = OperatorInfo { Pos = { 857, 161.922 } },
+				}
+			},
+		}
+	}
+}
+```
+
+This appears to be a bit cluttered. In fact, it is recommended to omit fields that are not needed in this way, as we have found that omitting some fields results in their default values. Note, however, that omitting `ViewInfo` will cause the nodes to be superimposed, which will reduce the ease of editing.
+
+```lua
+{
+	Tools = ordered() {
+		Group1 = GroupOperator {
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "BrightnessContrast1",
+					Source = "Input",
+				}
+			},
+			Outputs = {
+				Output1 = InstanceOutput {
+					SourceOp = "Dissolve1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo {
+			},
+			Tools = ordered() {
+				Dissolve1 = Dissolve {
+					Inputs = {
+						Background = Input {
+							SourceOp = "Plasma1",
+							Source = "Output",
+						},
+						Foreground = Input {
+							SourceOp = "BrightnessContrast1",
+							Source = "Output",
+						},
+					},
+				},
+				BrightnessContrast1 = BrightnessContrast {
+					Inputs = {
+						Input = Input {
+							SourceOp = "MediaIn1",
+							Source = "Output",
+						},
+					},
+				},
+				Plasma1 = Plasma {
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+					},
+				}
+			},
+		}
+	}
+}
+```
+
 ## Psd To Png Files
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
