@@ -1,2 +1,1 @@
-Welcome to the DaVinciResolve.TTSTools wiki!
-[[Development]]
+Welcome to the DaVinciResolve.TTSTools wiki! This wiki has some useful tips for developers of Davinci Resolve scripts (lua) or those interested in developing tools for TTS software products.
