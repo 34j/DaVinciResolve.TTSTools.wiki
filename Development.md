@@ -1,4 +1,19 @@
-## Psd to png files
+## Image Files To Fusion Composition
+
+DaVinci Resolve Fusion offers two ways to import/export node data. Both file formats can be opened in a text editor. The files are written in lua table format, and their contents are very similar, but the `.settings` file seems to be almost more "downward compatible".
+
+- `.comp` file
+
+    This file contains information such as frames and animations and is specific to the project.
+
+- `.settings` file
+
+    This file contains only node information and is suitable for use in multiple projects.
+
+Thus, the `.settings` file is more consistent with our purpose.
+A `.settings` file is usually written in the following format:
+
+## Psd To Png Files
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
 
