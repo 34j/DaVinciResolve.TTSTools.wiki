@@ -1,5 +1,16 @@
 ## Image Files To Fusion Composition
 
+### Strategy
+
+There are two ways to create a fusion composition
+
+- Call the Fusion api.
+- Create the configuration file described below and import it.
+
+Concerned by the lack of documentation for the fusion api, we decided to settle for the second method.
+
+### File format
+
 DaVinci Resolve Fusion offers two ways to import/export node data. Both file formats can be opened in a text editor. The files are written in lua table format, and their contents are very similar, but the `.settings` file seems to be almost more "downward compatible".
 
 - `.comp` file
@@ -139,6 +150,12 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 	}
 }
 ```
+
+### Node structure
+
+- Merge and iif for selecting
+- Transform for selecting which merge to activate using combobox (user control)
+- GroupOperator to gather all comboboxes
 
 ## Psd To Png Files
 
