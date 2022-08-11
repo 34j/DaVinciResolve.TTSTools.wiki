@@ -153,11 +153,13 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 
 ### Node structure
 
+`iif(expression, true_value, false_value)`
+
 - Merge
 ```lua
 Merge1 = Merge {
 	Inputs = {
-		Blend = Input { Expression = "iif( (Node).(Key) == 1)", },
+		Blend = Input { Expression = "iif( (Node).(Key) == 1, 0, 1)", },
 		Background = Input {
 			SourceOp = "(BackgroundSource)",
 			Source = "Output",
