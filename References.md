@@ -5,7 +5,7 @@
 
 ## Development Manual
 
-Note that these documents can be opened from your browser.
+Note that documents can be opened from your browser even if they are on your hard disk.
 
 - Scripting (except for fusion): [`C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting\README.txt`](file:///C:/ProgramData/Blackmagic%20Design/DaVinci%20Resolve/Support/Developer/Scripting/README.txt)
 - Workflow Integrations (UIManager): [`C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Workflow Integrations\README.txt`](file:///C:\ProgramData\Blackmagic%20Design\DaVinci%20Resolve\Support\Developer\Workflow%20Integrations\README.txt)
