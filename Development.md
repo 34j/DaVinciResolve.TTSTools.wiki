@@ -153,10 +153,54 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 
 ### Node structure
 
-- Merge and iif for selecting
+- Merge
+```lua
+Merge1 = Merge {
+	Inputs = {
+		Blend = Input { Expression = "iif( (Node).(Key) == 1)", },
+		Background = Input {
+			SourceOp = "(BackgroundSource)",
+			Source = "Output",
+		},
+		Foreground = Input {
+			SourceOp = "(ForegroundSource)",
+			Source = "Output",
+		},
+	},
+},
+```
 - Transform for selecting which merge to activate using combobox (user control)
+```
+(Node) = (Any) {
+	UserControls = ordered() {
+		(Key) = {
+			LINKS_Name = "(Key)",
+			LINKID_DataType = "Number",
+			INPID_InputControl = "ComboControl",
+			INP_Integer = false,
+			{ CCS_AddString = "option1" },
+			{ CCS_AddString = "option2" },
+			{ CCS_AddString = "option3" },
+		}
+	}
+}
+```
 - GroupOperator to gather all comboboxes
-
+```
+Root = GroupOperator {
+	Inputs = ordered() {
+		Input1 = InstanceInput {
+			SourceOp = "(Node)",
+			Source = "(Key)",
+		},
+		Input2 = InstanceInput {
+			SourceOp = "(Node)",
+			Source = "(Key)",
+			Default = 1,
+		},
+	}
+}
+```
 ## Psd To Png Files
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
