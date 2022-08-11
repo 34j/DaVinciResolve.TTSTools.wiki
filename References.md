@@ -8,7 +8,7 @@
 - Scripting: [`C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Scripting\README.txt`](file:///C:/ProgramData/Blackmagic%20Design/DaVinci%20Resolve/Support/Developer/Scripting/README.txt)
 - Fusion Fuse Manual: `C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Fusion Fuse\Fusion Fuse Manual.pdf`
 - Workflow Integrations (UIManager): [`C:\ProgramData\Blackmagic Design\DaVinci Resolve\Support\Developer\Workflow Integrations\README.txt`](file:///C:\ProgramData\Blackmagic%20Design\DaVinci%20Resolve\Support\Developer\Workflow%20Integrations\README.txt)
-- Fusion Scripting (Old): [Fusion8 Scripting Guide.pdf](https://documents.blackmagicdesign.com/UserManuals/Fusion8_Scripting_Guide.pdf)
+- Fusion Scripting (Old, seems to be not updated [Petition · Get Blackmagic Design to Update The Fusion Scripting Manual · Change\.org](https://www.change.org/p/blackmagic-design-get-blackmagic-design-to-update-the-fusion-scripting-manual?lang=en-US)): [Fusion8 Scripting Guide.pdf](https://documents.blackmagicdesign.com/UserManuals/Fusion8_Scripting_Guide.pdf)
 
 Below are copies (online versions) of the above.
 
