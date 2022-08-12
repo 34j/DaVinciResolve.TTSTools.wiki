@@ -1,2 +1,3 @@
 - [luafun](https://github.com/luafun/luafun): [documantation](https://luafun.github.io/)
 - [FlashAir_UTF8toSJIS](https://github.com/AoiSaya/FlashAir_UTF8toSJIS)
+- [inspect.lua](https://github.com/kikito/inspect.lua)
