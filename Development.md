@@ -152,7 +152,7 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 ```
 
 ### Node structure
-
+Expression is available only if you right-click on the label to bring up the menu and there is an item called "Expression".
 `iif(expression, true_value, false_value)`
 
 - Merge
