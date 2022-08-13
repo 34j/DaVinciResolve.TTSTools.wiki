@@ -154,8 +154,8 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 ### Node structure
 Expression is available only if you right-click on the label to bring up the menu and there is an item called "Expression".
 `iif(expression, true_value, false_value)`
-
-- Merge
+- Loader to load an image
+- Merge to merge images
 ```lua
 Merge1 = Merge {
 	Inputs = {
@@ -171,7 +171,7 @@ Merge1 = Merge {
 	},
 },
 ```
-- Transform for selecting which merge to activate using combobox (user control)
+- Any control which has user controls
 ```
 (Node) = (Any) {
 	UserControls = ordered() {
@@ -187,7 +187,7 @@ Merge1 = Merge {
 	}
 }
 ```
-- GroupOperator to gather all comboboxes
+- GroupOperator or MacroOperator to gather all inputs
 ```
 Root = GroupOperator {
 	Inputs = ordered() {
