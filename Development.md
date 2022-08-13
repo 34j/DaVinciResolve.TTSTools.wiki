@@ -152,6 +152,9 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 ```
 
 ### Node structure
+
+#### Strategy 1: Use expressions and merge
+
 Expression is available only if you right-click on the label to bring up the menu and there is an item called "Expression".
 `iif(expression, true_value, false_value)`
 - Loader to load an image
@@ -187,7 +190,7 @@ Merge1 = Merge {
 	}
 }
 ```
-- GroupOperator or MacroOperator to gather all inputs
+- GroupOperator or MacroOperator to gather all inputs. The difference between GroupOperator and MacroOperator seems to be whether the nodes inside can be edited from the editor or the inputs can be edited from the editor.
 ```
 Root = GroupOperator {
 	Inputs = ordered() {
@@ -203,6 +206,11 @@ Root = GroupOperator {
 	}
 }
 ```
+
+#### Strategy 2: Generate compositions from scripts each time a combo box is edited
+
+According to [Fusion8\_Scripting\_Guide\.pdf](https://documents.blackmagicdesign.com/UserManuals/Fusion8_Scripting_Guide.pdf), `Interactive Scripts`, `External Scripts`, `Events & Callbacks` are the only script types that can edit inputs of compositions.
+
 ## Psd To Png Files
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
