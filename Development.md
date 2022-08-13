@@ -116,8 +116,6 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 					Source = "Output",
 				}
 			},
-			ViewInfo = GroupInfo {
-			},
 			Tools = ordered() {
 				Dissolve1 = Dissolve {
 					Inputs = {
