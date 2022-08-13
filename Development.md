@@ -21,7 +21,7 @@ DaVinci Resolve Fusion offers two ways to import/export node data. Both file for
 
     This file contains only node information and is suitable for use in multiple projects.
 
-Thus, the `.settings` file is more consistent with our purpose.
+Thus, the `.settings` file is more consistent with our purpose. Note that `.settings` file can be imported by locating it to `Edit` folder and dragging it from `ToolBox`.
 A `.settings` file is usually written in the following format:
 
 ```lua
