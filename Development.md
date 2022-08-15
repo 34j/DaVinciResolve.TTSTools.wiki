@@ -211,6 +211,7 @@ According to [Fusion8\_Scripting\_Guide\.pdf](https://documents.blackmagicdesign
 
 ##### 1. UI: UIManager, comp script
 ##### 2. UI: Fusion Composition, button callbacks & events & comp script
+In this case, UI cannot be dynamically changed, which may result in huge amount of comboboxes and checkboxes in some cases.
 
 ## Psd To Png Files
 
