@@ -209,6 +209,9 @@ Root = GroupOperator {
 
 According to [Fusion8\_Scripting\_Guide\.pdf](https://documents.blackmagicdesign.com/UserManuals/Fusion8_Scripting_Guide.pdf), `Interactive Scripts`, `External Scripts`, `Events & Callbacks` are the only script types that can edit inputs of compositions.
 
+##### 1. UI: UIManager, comp script
+##### 2. UI: Fusion Composition, button callbacks & events & comp script
+
 ## Psd To Png Files
 
 ### [psd2pngs](https://github.com/34j/psd2pngs) (手前味噌)
