@@ -23,7 +23,8 @@ DaVinci Resolve Fusion offers two ways to import/export node data. Both file for
 
 Thus, the `.settings` file is more consistent with our purpose. Note that `.settings` file can be imported by locating it to `Edit` folder and dragging it from `ToolBox`.
 A `.settings` file is usually written in the following format:
-
+<details>
+<summary>code</summary><pre>
 ```lua
 {
 	Tools = ordered() {
@@ -97,9 +98,12 @@ A `.settings` file is usually written in the following format:
 	}
 }
 ```
+</pre></details>
 
 This appears to be a bit cluttered. In fact, it is recommended to omit fields that are not needed in this way, as we have found that omitting some fields results in their default values. Note, however, that omitting `ViewInfo` will cause the nodes to be superimposed, which will reduce the ease of editing.
 
+<details>
+<summary>code</summary><pre>
 ```lua
 {
 	Tools = ordered() {
@@ -148,6 +152,7 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 	}
 }
 ```
+</pre></details>
 
 ### Node structure
 
