@@ -161,7 +161,20 @@ This appears to be a bit cluttered. In fact, it is recommended to omit fields th
 Expression is available only if you right-click on the label to bring up the menu and there is an item called "Expression".
 `iif(expression, true_value, false_value)`
 - Loader to load an image
+
+```lua
+Loader1 = Loader {
+	Clips = {
+		Clip {
+			Filename = "(Filename)",
+			FormatID = "PNGFormat",
+		},
+	},
+},
+```
+
 - Merge to merge images
+
 ```lua
 Merge1 = Merge {
 	Inputs = {
@@ -198,7 +211,7 @@ User Controls are not documented in [Fusion8\_Scripting\_Guide\.pdf](https://doc
 			LINKS_Name = "(Key(this name will be displayed))",
 			LINKID_DataType = "Number",
 			INPID_InputControl = "CheckboxControl",
-			INP_Integer = false,
+			INP_Integer = true,
 			INP_Default = 1,
 			ICS_ControlPage = "User", 
 		}
@@ -222,7 +235,7 @@ Root = (GroupOperator/MacroOperator) {
 		},
 	},
 	Outputs = { MainOutput1 = InstanceOutput {SourceOp = "", Source="Output"} },
-	Tools = {},
+	Tools = ordered() {},
 }
 ```
 
