@@ -177,25 +177,39 @@ Merge1 = Merge {
 	},
 },
 ```
-- Any control which has user controls
-```
+
+- User Controls in any control
+User Controls are not documented in [Fusion8\_Scripting\_Guide\.pdf](https://documents.blackmagicdesign.com/UserManuals/Fusion8_Scripting_Guide.pdf), so you have to discover by yourself.
+```lua
 (Node) = (Any) {
 	UserControls = ordered() {
-		(Key) = {
-			LINKS_Name = "(Key)",
+		ComboBox1 = {
+			LINKS_Name = "(Key(this name will be displayed))",
 			LINKID_DataType = "Number",
 			INPID_InputControl = "ComboControl",
-			INP_Integer = false,
+			INP_Integer = true,
+			INP_Default = 1,
+			ICS_ControlPage = "User", 
 			{ CCS_AddString = "option1" },
 			{ CCS_AddString = "option2" },
 			{ CCS_AddString = "option3" },
+		},
+		CheckBox1 = {
+			LINKS_Name = "(Key(this name will be displayed))",
+			LINKID_DataType = "Number",
+			INPID_InputControl = "CheckboxControl",
+			INP_Integer = false,
+			INP_Default = 1,
+			ICS_ControlPage = "User", 
 		}
 	}
 }
 ```
+
 - GroupOperator or MacroOperator to gather all inputs. The difference between GroupOperator and MacroOperator seems to be whether the nodes inside can be edited from the editor or the inputs can be edited from the editor.
-```
-Root = GroupOperator {
+
+```lua
+Root = (GroupOperator/MacroOperator) {
 	Inputs = ordered() {
 		Input1 = InstanceInput {
 			SourceOp = "(Node)",
@@ -206,7 +220,9 @@ Root = GroupOperator {
 			Source = "(Key)",
 			Default = 1,
 		},
-	}
+	},
+	Outputs = { MainOutput1 = InstanceOutput {SourceOp = "", Source="Output"} },
+	Tools = {},
 }
 ```
 
